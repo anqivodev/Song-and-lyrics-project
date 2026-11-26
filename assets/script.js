@@ -1,4 +1,4 @@
-const BACKEND_URL = "http://127.0.0.1:4100";
+const BACKEND_URL = "";
 const AUDIO_URL = `${BACKEND_URL}/media/heeriye.mp3`;
 const LYRICS_URL = `${BACKEND_URL}/media/heeriye.lrc`;
 
